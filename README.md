@@ -1,6 +1,8 @@
 # Employee Management REST API
 
-A production-oriented Employee Management REST API developed using Python, Django and Django REST Framework.
+An earlier portfolio copy of the Employee Management REST API developed using Python, Django and Django REST Framework.
+
+> **Recommended repository:** See [Django Employee Management API](https://github.com/VenkateshKrishnamoorthy89/django-employee-management-api) for the flagship portfolio version, including GitHub Actions checks and tests. This repository is retained for reference.
 
 This personal portfolio project demonstrates enterprise backend development concepts, including layered architecture, secure authentication, role-based authorization, transactional business operations, API versioning and automated testing.
 
